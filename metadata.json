@@ -1,0 +1,8 @@
+{
+  "name": "Jungle Ranger Academy: Descriptive Text",
+  "description": "Media pembelajaran gamifikasi Bahasa Inggris SMP Kelas VII (Fase D) bertema Penjaga Hutan Rimba bersama Raka si Orangutan untuk materi Descriptive Text.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
